@@ -70,7 +70,7 @@ do {
   // use a shader that sample from an image
   let vShader = try DDDFragmentShader(from: "main", withExtention: "vsh")
   let fShader = try DDDFragmentShader(from: "main", withExtention: "fsh")
-  let fModifier = try! String(contentsOf: Bundle.main.url(forResource: "modifier", withExtension: "fsh")!)
+  let fModifier = try String(contentsOf: Bundle.main.url(forResource: "modifier", withExtension: "fsh")!)
   let program = try DDDShaderProgram(vertex: vShader, fragment: fShader, modifier: [.fragment: fModifier])
   node.material.shaderProgram = program
 
