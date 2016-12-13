@@ -25,7 +25,7 @@
 - `DDDShader`: one of the program shader. It should be either:
   - `DDDVertexShader`
   - `DDDFragmentShader`
-- Shader modifiers: some custom modifiers can be added within main shader structure.
+- [Shader modifiers](https://github.com/gsabran/DDDKit/wiki/Shader-Modifiers): some custom modifiers can be added within main shader structure.
 
 ## Example
 
