@@ -1,10 +1,10 @@
 # DDDKit
-An open source Swift (OpenGL backed) library for 3D rendering, with focus on video support.
+An open source iOS 360 video player. It's in Swift (OpenGL backed) and designed as a generic library for 3D rendering.
 
 ### Example of use cases
-- generic 3D scene
 - 360 video player
 - photo / video filters within a 3D scene
+- generic 3D scene
 
 ### Not currently supported
 - physics
